@@ -10,10 +10,11 @@
       "status": "tracking",
       "method": "auto (page element) (browser)",
       "last_price": 10.14,
-      "last_checked": "2026-12-25T00:01:55+00:00",
-      "fail_count": 0,
+      "last_checked": "2026-12-25T23:51:38+00:00",
+      "fail_count": 1,
       "_tracked_key": "auto",
-      "_link_only": true
+      "_link_only": true,
+      "note": "last check failed — showing earlier price"
     },
     {
       "id": "wwwlazadasg-hgr3ub",
@@ -26,10 +27,11 @@
       "status": "tracking",
       "method": "auto (page element) (browser)",
       "last_price": 957.86,
-      "last_checked": "2026-12-25T00:02:03+00:00",
-      "fail_count": 0,
+      "last_checked": "2026-12-25T23:52:40+00:00",
+      "fail_count": 1,
       "_tracked_key": "auto",
-      "_link_only": true
+      "_link_only": true,
+      "note": "last check failed — showing earlier price"
     },
     {
       "id": "wwwfairpricecomsg-ytnmvc",
@@ -42,8 +44,8 @@
       "status": "tracking",
       "method": "🎯 Kellogg's Granola - Dark Cho",
       "last_price": 10.5,
-      "last_checked": "2026-12-25T00:02:35+00:00",
-      "fail_count": 21,
+      "last_checked": "2026-12-25T23:53:02+00:00",
+      "fail_count": 22,
       "_link_only": true,
       "watch_label": "Kellogg's Granola - Dark Chocolate 350g | Brand: Kellogg's",
       "_tracked_key": "Kellogg's Granola - Dark Chocolate 350g | Brand: Kellogg's",
@@ -60,7 +62,7 @@
       "status": "tracking",
       "method": "auto (structured data) (scraperapi)",
       "last_price": 109.0,
-      "last_checked": "2026-12-25T00:03:09+00:00",
+      "last_checked": "2026-12-25T23:53:29+00:00",
       "fail_count": 0,
       "_tracked_key": "auto",
       "_link_only": true
@@ -76,9 +78,9 @@
       "status": "tracking",
       "method": "🎯 LOGITECH MX MASTER 4 WIRELES",
       "last_price": 181.0,
-      "last_checked": "2026-12-25T00:03:53+00:00",
+      "last_checked": "2026-12-25T23:54:30+00:00",
       "_link_only": true,
-      "fail_count": 6,
+      "fail_count": 7,
       "_tracked_key": "LOGITECH MX MASTER 4 WIRELESS MOUSE - GRAPHITE 910-007565 App 4.9 (35)",
       "watch_label": "LOGITECH MX MASTER 4 WIRELESS MOUSE - GRAPHITE 910-007565 App 4.9 (35)",
       "note": "last check failed — showing earlier price"
@@ -94,7 +96,7 @@
       "status": "tracking",
       "method": "✈️ google flights",
       "last_price": 477.0,
-      "last_checked": "2026-12-25T00:03:59+00:00",
+      "last_checked": "2026-12-25T23:54:48+00:00",
       "_link_only": true,
       "fail_count": 0,
       "_tracked_key": "auto"
@@ -110,9 +112,9 @@
       "status": "tracking",
       "method": "🎯 Black Shark | 55W Fast Charg",
       "last_price": 66.53,
-      "last_checked": "2026-12-25T00:04:29+00:00",
+      "last_checked": "2026-12-25T23:55:50+00:00",
       "_link_only": true,
-      "fail_count": 103,
+      "fail_count": 104,
       "watch_label": "Black Shark | 55W Fast Charging Portable Charger 20000mAh App 4.9 (164",
       "_tracked_key": "Black Shark | 55W Fast Charging Portable Charger 20000mAh App 4.9 (164",
       "note": "last check failed — showing earlier price"
